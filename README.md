@@ -9,8 +9,9 @@ Honors Computer Science and Mathematics student at Rutgers University–New Brun
 **[TimothyHsu.dev](https://timothyhsu.dev)**  
 My site. More about my work and interests.
 
-**GLIMPSE**  
-Geometric Lens for Inspecting the Multiplicity of Sets and Explanations. An interactive tool for comparing equally accurate models, visualizing their disagreements, and exploring changes that would flip a prediction.
+**Waypoint**  
+A local hub for your Mac: one hotkey to search and jump to any window, Chrome tab, email, or task, with a custom organizer that sorts your windows into categories and quits apps you aren't using to free memory, so they reopen right where you left them.
+Retrofuturist look (inspired by Evangelion and Cowboy Bebop) 
 
 **Scarlet Market**  
 A prediction market for friend groups and campus organizations. Trade tokens on local yes/no questions, with a separate token economy for each group.
